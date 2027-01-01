@@ -27,24 +27,24 @@ Previously mobile banking at scale, now building AI solutions end to end.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌍 <a href="https://allieenglish.app">Allie English</a></h3>
+      <h3><img src="https://allieenglish.app/apple-touch-icon.png" width="28" height="28" align="absmiddle" alt="" />&nbsp; <a href="https://allieenglish.app">Allie English</a></h3>
       <p>Your AI ally for English. Translates with the right tone, polishes your drafts and saves key vocabulary so you learn it.</p>
       <sub><b>Published on the App Store</b> · LLM · iOS</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>📄 <a href="https://github.com/victorcastro/aptum">Aptum</a></h3>
+      <h3><img src="https://raw.githubusercontent.com/victorcastro/aptum/main/docs/brand/aptum-icon.svg" width="28" height="28" align="absmiddle" alt="" />&nbsp; <a href="https://github.com/victorcastro/aptum">Aptum</a></h3>
       <p>Self-hosted CV builder with AI review. Keep a CV for each type of job and export files that ATS can read.</p>
       <sub><b>Open Source</b> · LLM · FastAPI · Next.js</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔳 <a href="https://victorcastro.github.io/qr-generator/">QR Generator</a></h3>
+      <h3><img src="https://victorcastro.github.io/qr-generator/favicon.svg" width="28" height="28" align="absmiddle" alt="" />&nbsp; <a href="https://victorcastro.github.io/qr-generator/">QR Generator</a></h3>
       <p>Paste a link, get its QR code. Generated in your browser, so the link never leaves your device.</p>
       <sub><b>Free web tool</b> · No accounts · No ads</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>💬 <a href="https://victorcastro.github.io/engly">Engly</a></h3>
+      <h3><img src="https://victorcastro.github.io/engly/apple-touch-icon.png" width="28" height="28" align="absmiddle" alt="" />&nbsp; <a href="https://victorcastro.github.io/engly">Engly</a></h3>
       <p>English coach built into your AI coding agent. Every prompt becomes a mini lesson.</p>
       <sub><b>Open Source</b> · AI agents · TypeScript</sub>
     </td>
