@@ -2,39 +2,27 @@
 
 # Victor Hugo Castro Contreras
 
-**AI Engineer · Software Architecture**
+**AI Engineer · LLM Applications, AI Agents and RAG · Software Architecture**
 
-I design and ship AI-powered products: LLM apps, agents and the tooling around them.
-Previously mobile banking at scale, now building AI solutions end to end.
+[Portfolio](https://victorcastro.dev) · [YouTube](https://www.youtube.com/@soyNativoDigital) · [Email](mailto:victorcastro.io@icloud.com)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-victorcastro.dev-0A0A0A?style=for-the-badge&logo=safari&logoColor=white)](https://victorcastro.dev)
-[![YouTube](https://img.shields.io/badge/YouTube-@soyNativoDigital-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@soyNativoDigital)
+I design and ship AI-powered products end to end: LLM applications, AI agents and RAG pipelines, from prompt engineering and evaluation to production APIs in Python and TypeScript. I come from building iOS and Android mobile banking used by millions of users, and I bring that same focus on clean architecture, testing, CI/CD and reliability to AI.
 
 </div>
-<br>
-
-## 🧠 What I Do
-
-- **LLM applications**: prompt design, structured outputs, tool use, evaluation.
-- **Agents and automation**: multi-step workflows that call tools and APIs reliably.
-- **RAG and data pipelines**: retrieval, embeddings, vector search over real data.
-- **Production engineering**: clean architecture, testing, CI/CD, observability.
 
 <br>
-
-## 🚀 AI Products
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><img src="https://allieenglish.app/apple-touch-icon.png" width="28" height="28" align="absmiddle" alt="" />&nbsp; <a href="https://allieenglish.app">Allie English</a></h3>
-      <p>Your AI ally for English. Translates with the right tone, polishes your drafts and saves key vocabulary so you learn it.</p>
+      <p>AI English assistant for Spanish speakers. Translates with the right tone, polishes your drafts, answers your questions in chat and saves key vocabulary.</p>
       <sub><b>Published on the App Store</b> · LLM · iOS</sub>
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/victorcastro/aptum/main/docs/brand/aptum-icon.svg" width="28" height="28" align="absmiddle" alt="" />&nbsp; <a href="https://github.com/victorcastro/aptum">Aptum</a></h3>
-      <p>Self-hosted CV builder with AI review. Keep a CV for each type of job and export files that ATS can read.</p>
-      <sub><b>Open Source</b> · LLM · FastAPI · Next.js</sub>
+      <p>Self-hosted, ATS-friendly CV builder with AI review. Keep a CV for each type of job and export it as PDF or Word.</p>
+      <sub><b>Open Source</b> · LLM · Python · FastAPI · Next.js · pgvector</sub>
     </td>
   </tr>
   <tr>
@@ -51,39 +39,15 @@ Previously mobile banking at scale, now building AI solutions end to end.
   </tr>
 </table>
 
-<br>
+## What I Do
 
-## 🧰 Stack
+- **LLM applications**: prompt engineering, structured outputs, tool use (function calling), evaluation.
+- **AI agents and automation**: multi-step workflows and MCP, calling tools and APIs reliably.
+- **RAG and data pipelines**: retrieval, embeddings and semantic search over real data with vector databases.
+- **Production engineering**: clean architecture, backend APIs, Docker, testing, CI/CD, observability.
 
-| | |
-| :-- | :-- |
-| **AI / LLM** | `Python` · `Claude API` · `OpenAI` · `LangChain` · `MCP` |
-| **Backend & data** | `FastAPI` · `Pydantic` · `PostgreSQL` · `Node.js` · `Docker` |
-| **Clients & delivery** | `Swift` · `Android` · `GitHub Actions` · `Fastlane` · `Jenkins` |
+## Stack
 
-<br>
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=victorcastro&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=victorcastro&show_icons=true&hide_border=true" />
-    <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=victorcastro&show_icons=true&hide_border=true" height="160" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=victorcastro&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=victorcastro&layout=compact&hide_border=true" />
-    <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorcastro&layout=compact&hide_border=true" height="160" />
-  </picture>
-</p>
-
-<details>
-<summary><b>More about me</b></summary>
-
-- 🏦 Built mobile banking used by millions of users
-- 🏗️ Clean architecture, testing and maintainable code
-- 🎥 Content creator at [@soyNativoDigital](https://www.youtube.com/@soyNativoDigital)
-- 📫 Contact: [victorcastro.io@icloud.com](mailto:victorcastro.io@icloud.com)
-
-</details>
+- **AI / LLM**: Python, Claude API, OpenAI, LangChain, MCP
+- **Backend & data**: FastAPI, Pydantic, PostgreSQL, pgvector, Node.js, TypeScript, Docker
+- **Clients & delivery**: Swift, Android, GitHub Actions, Fastlane, Jenkins
